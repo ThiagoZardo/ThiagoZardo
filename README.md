@@ -1,48 +1,22 @@
 # Thiago Zardo
 
-**Desenvolvedor Full Stack | Web, Mobile, APIs e Automação**
+**Software Engineer · Full Stack & Backend** &nbsp; | &nbsp; Brasil · Remoto &nbsp; | &nbsp; [English](https://github.com/ThiagoZardo/ThiagoZardo/blob/main/README.en.md)
 
-Crio soluções digitais com foco em produto, performance e operação: sistemas web, aplicativos mobile, dashboards, integrações com APIs e automações para reduzir trabalho manual.
+Desenvolvo APIs em TypeScript e Node.js, aplicações web em React e apps em React Native. Trabalho com software em produção desde 2022, em produtos de energia solar, cibersegurança e serviços financeiros.
 
-· [LinkedIn](https://www.linkedin.com/in/thiago-jarilho-zardo/) · [E-mail](mailto:tzardo.developer@gmail.com)
+[Portfólio](https://thiagozardo.github.io/) · [Cases de engenharia](https://thiagozardo.github.io/#work) · [LinkedIn](https://www.linkedin.com/in/thiago-jarilho-zardo/) · [E-mail](mailto:tzardo.developer@gmail.com)
 
----
+## Experiência em produção
 
-## Sobre mim
+- **Pagamentos.** Na migração de um provedor bancário, adaptei integrações e validei fluxos de Pix, boletos e transferências entre a API, o aplicativo e o backoffice.
+- **Desempenho.** Identifiquei registros descartáveis que sobrecarregavam uma consulta e automatizei a limpeza no MySQL. A geração de propostas de energia solar passou de **cerca de 3 minutos para poucos segundos**.
+- **Mobile.** Corrigi falhas de build, tipagem e execução de um aplicativo legado em React Native e o lancei para uma base inicial de **cerca de 2 mil usuários**.
+- **Entrega de software.** Criei um ambiente isolado na AWS com Terraform e automatizei o deploy da API e dos workers com GitHub Actions. A equipe passou a validar integrações antes de publicar mudanças em produção.
 
-Sou desenvolvedor full stack com experiência em frontend, backend, mobile, APIs, DevOps e cloud. Trabalho com tecnologias como React, React Native, Node.js, TypeScript, NestJS, PHP, .NET, C#, bancos de dados relacionais e não relacionais, além de ferramentas de infraestrutura e automação.
+## Projetos públicos
 
-Tenho interesse especial por soluções que conectam tecnologia a resultado prático: organizar processos, melhorar fluxos internos, integrar sistemas e entregar produtos digitais fáceis de manter.
-
-## Stack principal
-
-- **Frontend:** React, Next.js, Vue.js, HTML, CSS, Tailwind CSS
-- **Mobile:** React Native
-- **Backend:** Node.js, Express, NestJS, PHP, .NET, C#
-- **Banco de dados:** MySQL, MongoDB, Sequelize
-- **Testes:** Jest, React Testing Library, Mocha, Chai, Sinon
-- **DevOps e ferramentas:** Git, Linux, Bash, Docker, CI/CD
-- **Cloud e infraestrutura:** AWS, GCP, Kubernetes, Terraform
-
-## Tecnologias e ferramentas
-
-`TypeScript` · `JavaScript` · `Python` · `React` · `Next.js` · `React Native` · `Vue.js` · `Node.js` · `NestJS` · `Express` · `PHP` · `.NET` · `C#` · `MySQL` · `MongoDB` · `Docker` · `AWS` · `GCP` · `Kubernetes` · `Terraform` · `Git`
-
-## Áreas de atuação
-
-- Desenvolvimento de aplicações web e mobile
-- APIs REST e integrações entre sistemas
-- Dashboards e ferramentas internas
-- Automações para processos repetitivos
-- Sistemas sob medida para operação e gestão
-- Modernização e manutenção de bases existentes
-
-
-## Contato
-
-- LinkedIn: [thiago-jarilho-zardo](https://www.linkedin.com/in/thiago-jarilho-zardo/)
-- E-mail: [tzardo.developer@gmail.com](mailto:tzardo.developer@gmail.com)
-
----
-
-Aberto a conversas sobre desenvolvimento web, mobile, automações, integrações e produtos digitais.
+| Projeto | O que explorar |
+| --- | --- |
+| [AutoFlex API](https://github.com/ThiagoZardo/autoflex-api) | Como calcular um plano de produção quando dois produtos disputam a mesma matéria-prima. NestJS, TypeORM e MySQL. |
+| [AutoFlex Web](https://github.com/ThiagoZardo/autoflex-web) | Como o estoque e as receitas de cada produto se traduzem em quantidades e valores na interface. Next.js, TypeScript e Redux Toolkit. |
+| [Korp](https://github.com/ThiagoZardo/korp-devops-challenge) | Como provisionar um serviço em Go com Ansible e Docker e acompanhar suas métricas no Prometheus e no Grafana. |
